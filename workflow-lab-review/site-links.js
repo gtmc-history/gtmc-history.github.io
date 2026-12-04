@@ -1,1 +1,1 @@
-window.WORKFLOW_LINKS = {"ready":false,"starter":"","catchup":"","full":"","submit":""};
+window.WORKFLOW_LINKS = {"ready":true,"starter":"https://docs.google.com/spreadsheets/d/1UQNi188APdbinWXbL5lAU-kH5i0xTiNa-4BKUjivrYQ/copy","catchup":"https://docs.google.com/spreadsheets/d/1_xqMFMNLIeJAdPZn0pqSOQgJeVPnvHpkCatilDc2Elk/copy","full":"https://docs.google.com/spreadsheets/d/1E2v6jsAI91RpWn1UDUBYYY1Qw8LrOO32w_sKRZFe9Wk/copy","submit":""};
